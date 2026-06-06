@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Mvc2.Api.Core/Mvc2.Api.Core.csproj" />
+  <Project Path="Mvc2Api/Mvc2Api.csproj" />
+</Solution>
